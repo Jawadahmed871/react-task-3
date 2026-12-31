@@ -1,0 +1,91 @@
+/* Full page */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e5e5e5;
+}
+
+/* Card */
+.signup-box {
+  width: 350px;
+  background: #dcdcdc;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+/* Heading */
+.signup-box h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Labels */
+.signup-box h4 {
+  margin: 10px 0 5px;
+  font-weight: 500;
+}
+
+/* Inputs */
+.signup-box input {
+  width: 100%;
+  height: 45px;
+  border-radius: 8px;
+  border: 2px solid goldenrod;
+  padding: 10px;
+  outline: none;
+}
+
+/* Password field */
+.password-field {
+  position: relative;
+}
+
+.password-field .eye {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  cursor: pointer;
+}
+
+/* Rules */
+.rules {
+  font-size: 13px;
+  margin-top: 10px;
+  color: gray;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+
+/* Valid rule */
+.valid {
+  color: green;
+  font-weight: bold;
+}
+
+/* Button */
+.signup-box button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  border: none;
+  background-color: goldenrod;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Bottom text */
+.signin-text {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.signin-text span {
+  font-weight: bold;
+  cursor: pointer;
+}
